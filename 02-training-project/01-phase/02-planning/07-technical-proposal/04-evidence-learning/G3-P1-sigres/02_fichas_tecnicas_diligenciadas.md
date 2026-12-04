@@ -17,7 +17,7 @@
 | **5. Edición / Arquitectura** | Aplicación web SPA HTML5/TypeScript y API REST/WebSocket en contenedores Linux x86_64 |
 | **6. Cantidad y unidad** | `1` plataforma centralizada multi-sede (desplegada para `4` sedes) |
 | **8. Normas aplicables** | ISO/IEC 25010, Ley 1581 de 2012 (habeas data), Ley 23 de 1982, TLS 1.3, WCAG 2.1 AA |
-| **9. Compatibilidad** | Navegadores modernos (Chromium/Firefox/Safari), PostgreSQL 16+, HTTPS/WSS puerto 443, JSON UTF-8 |
+| **9. Compatibilidad** | Navegadores web estándar HTML5/ES2022/WebSockets, motor relacional compatible con PostgreSQL 16+, HTTPS/WSS puerto 443, JSON UTF-8 |
 | **10. Disponibilidad** | `99,9 %` mensual ($\le 43,8\text{ min/mes}$ de inactividad) mediante ejecución en doble instancia *stateless* |
 | **11. Garantía y soporte** | Garantía de corrección de defectos por `12` meses; soporte N1/N2/N3 según ANS |
 | **12. Condiciones operación** | Contenedores Docker con variables de entorno cifradas y registro de logs estructurados |
@@ -76,7 +76,7 @@
 | **2. Nombre del elemento** | Dispositivos Operativos de Punto de Venta (Caja), Tabletas para Meseros y Monitores KDS |
 | **3. Categoría** | Hardware cliente |
 | **4. Descripción técnica** | Equipamiento físico por sede para que los roles `Mesero`, `Cajero` y `Cocinero` operen SIGRES sin cuellos de botella en horas pico. |
-| **5. Edición / Arquitectura** | Tabletas Android/iPadOS/Linux táctiles (meseros), terminales todo-en-uno táctiles (caja) y monitores industriales/comerciales (cocina) |
+| **5. Edición / Arquitectura** | Tabletas táctiles multiplataforma (meseros), terminales todo-en-uno táctiles (caja) y monitores comerciales de pared (cocina) sin exigencia de marca |
 | **6. Cantidad y unidad** | `24` equipos en total para las `4` sedes (`16` tabletas mesero [4/sede] + `4` terminales POS caja [1/sede] + `4` pantallas KDS [1/sede]) |
 | **8. Normas aplicables** | Certificación eléctrica RETIE / UL, grado de protección mínimo IP52 en cocina (resistencia a salpicaduras y grasa) |
 | **9. Compatibilidad** | Conectividad Wi-Fi 802.11ac/ax (5 GHz) y Ethernet RJ45 (caja/KDS), soporte navegador web moderno TLS 1.3 |
