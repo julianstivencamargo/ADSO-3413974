@@ -9,7 +9,7 @@
 | Ficha | 3413974 |
 | Variante del escenario asignada (A, B, C o D) | `D` (`500` usuarios totales, `120` concurrentes, `4` sedes, `99,9 %` disponibilidad, tope año 1: `$160.000.000 COP`) |
 | Caso de estudio (nombre del proyecto de mi fork) | SIGRES — Sistema Integral de Gestión para Restaurantes |
-| Fecha de la última actualización | `2026-12-02` |
+| Fecha de la última actualización | `2026-12-03` |
 | Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
 
 ## 2. Qué reutilicé de mi trabajo del año
@@ -36,10 +36,10 @@ Si algún artefacto no existe en mi fork, indicar de dónde tomé el punto de pa
 
 - [x] A1. Formato de ficha técnica: [01_formato_ficha_tecnica.md](./01_formato_ficha_tecnica.md)
 - [x] A2. Fichas técnicas diligenciadas (4 o más): [02_fichas_tecnicas_diligenciadas.md](./02_fichas_tecnicas_diligenciadas.md)
-- [ ] A3. Referente técnico *(Commit 2 · 2026-12-03)*
-- [ ] A4. Dimensionamiento de licencias e inventario de dependencias *(Commit 2 · 2026-12-03)*
-- [ ] A5. Estimación de condiciones técnicas *(Commit 3 · 2026-12-04)*
-- [ ] A6. Estimación preliminar de condiciones económicas *(Commit 3 · 2026-12-04)*
+- [x] A3. Referente técnico (5 referentes con fecha y enlace de verificación): [03_referente_tecnico_normativo.md](./03_referente_tecnico_normativo.md)
+- [x] A4. Dimensionamiento de licencias e inventario de dependencias: [04_dimensionamiento_licencias.md](./04_dimensionamiento_licencias.md)
+- [x] A5. Estimación de condiciones técnicas (8 parámetros): [05_estimacion_condiciones_tecnicas.md](./05_estimacion_condiciones_tecnicas.md)
+- [x] A6. Estimación preliminar de condiciones económicas (hoja de cálculo con 48 fórmulas vivas): [06_estimacion_economica_preliminar.xlsx](./06_estimacion_economica_preliminar.xlsx) · [Resumen](./06_estimacion_economica_preliminar.md)
 
 ## 5. Autoevaluación de mínimos (marca solo lo que verificaste)
 
@@ -54,7 +54,9 @@ Si algún artefacto no existe en mi fork, indicar de dónde tomé el punto de pa
 
 | Fecha | Qué hice ese día | Commits |
 |---|---|---|
-| `2026-12-02` | Construcción de formato propio (`A1`) y 4 fichas técnicas Variante D (`A2`). | Commit 1 (`G3-P1`) |
+| `2026-12-02` | Construcción de formato propio (`A1`) y 4 fichas técnicas Variante D (`A2`). | [`81ee4f2`](https://github.com/julianstivencamargo/ADSO-3413974/commit/81ee4f2) |
+| `2026-12-03` | Levantamiento de 5 referentes legales verificados (`A3`), licenciamiento (`A4`) y neutralidad de marcas en `A2`. | Commit 2 (`G3-P1`) |
+| `2026-12-03` | Estimación de capacidad (`A5`, 8 parámetros), Excel con 48 fórmulas vivas 12/36 meses (`A6`) y cierre README. | Commit 3 (`G3-P1`) |
 
 ## 7. Fuentes consultadas
 
@@ -77,4 +79,4 @@ Declaro que este producto es de mi autoría, que lo elaboré reutilizando y ajus
 
 Declaro además que no incluí datos personales reales ni documentos reales de terceros en este repositorio público.
 
-Usuario de GitHub: `@julianstivencamargo` · Fecha: `2026-12-04`
+Usuario de GitHub: `@julianstivencamargo` · Fecha: `2026-12-03`
