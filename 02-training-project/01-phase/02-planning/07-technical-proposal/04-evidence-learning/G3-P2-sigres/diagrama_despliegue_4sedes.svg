@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 460" width="1240" height="460" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1240" height="460" fill="#f8fafc"/>
+  <text x="620" y="34" font-size="19" font-weight="bold" text-anchor="middle" fill="#0f172a">SIGRES · Arquitectura de Despliegue Ajustada (Variante D: 4 Sedes · 99,9 % HA)</text>
+
+  <!-- Node 1: 4 Sedes (x=25..245) -->
+  <g transform="translate(25,85)">
+    <polygon points="0,12 12,0 220,0 208,12" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+    <polygon points="208,12 220,0 220,250 208,262" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+    <rect x="0" y="12" width="208" height="250" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <text x="104" y="38" font-size="11" text-anchor="middle" fill="#475569">&lt;&lt;4 sedes · red local&gt;&gt;</text>
+    <text x="104" y="58" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Nodos Cliente (4 Sedes)</text>
+    <rect x="16" y="76" width="176" height="52" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+    <text x="104" y="98" font-size="11" font-weight="bold" text-anchor="middle" fill="#1e3a8a">16 Tabletas + 4 POS Caja</text>
+    <text x="104" y="114" font-size="10" text-anchor="middle" fill="#1e40af">120 concurrentes / 500 totales</text>
+    <rect x="16" y="140" width="176" height="52" rx="4" fill="#fef3c7" stroke="#d97706"/>
+    <text x="104" y="162" font-size="11" font-weight="bold" text-anchor="middle" fill="#78350f">4 Pantallas KDS + Menú QR</text>
+    <text x="104" y="178" font-size="10" text-anchor="middle" fill="#92400e">WebSocket Tiempo Real (≤ 5 s)</text>
+    <rect x="16" y="204" width="176" height="44" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+    <text x="104" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">4 Kits Wi-Fi 6 + UPS</text>
+    <text x="104" y="239" font-size="10" text-anchor="middle" fill="#475569">VLAN QR aislada + 20 min respaldo</text>
+  </g>
+
+  <!-- Node 2: Balanceador Proxy TLS (x=345..557) -->
+  <g transform="translate(345,85)">
+    <polygon points="0,12 12,0 212,0 200,12" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+    <polygon points="200,12 212,0 212,250 200,262" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+    <rect x="0" y="12" width="200" height="250" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <text x="100" y="38" font-size="11" text-anchor="middle" fill="#475569">&lt;&lt;DigitalOcean LB&gt;&gt;</text>
+    <text x="100" y="58" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Nodo Proxy &amp; Balanceador</text>
+    <rect x="18" y="85" width="164" height="62" rx="4" fill="#e0f2fe" stroke="#0284c7"/>
+    <text x="100" y="110" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">Balanceo Activo-Activo</text>
+    <text x="100" y="128" font-size="10" text-anchor="middle" fill="#0369a1">Healthcheck cada 10 s</text>
+    <rect x="18" y="165" width="164" height="62" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+    <text x="100" y="190" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Terminación TLS 1.3</text>
+    <text x="100" y="208" font-size="10" text-anchor="middle" fill="#475569">Certificados + Rate Limit</text>
+  </g>
+
+  <!-- Node 3: 2 Nodos App HA (x=660..872) -->
+  <g transform="translate(660,85)">
+    <polygon points="0,12 12,0 212,0 200,12" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+    <polygon points="200,12 212,0 212,250 200,262" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+    <rect x="0" y="12" width="200" height="250" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <text x="100" y="38" font-size="11" text-anchor="middle" fill="#475569">&lt;&lt;2 Droplets · 8 vCPU/16 GB&gt;&gt;</text>
+    <text x="100" y="58" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Nodos Aplicación HA</text>
+    <rect x="18" y="82" width="164" height="65" rx="4" fill="#dcfce7" stroke="#16a34a"/>
+    <text x="100" y="106" font-size="11" font-weight="bold" text-anchor="middle" fill="#14532d">Instancia App 1 &amp; App 2</text>
+    <text x="100" y="124" font-size="10" text-anchor="middle" fill="#166534">API NestJS + JWT/RBAC</text>
+    <text x="100" y="138" font-size="10" text-anchor="middle" fill="#166534">15 RPS pico (≤ 400 ms p95)</text>
+    <rect x="18" y="165" width="164" height="62" rx="4" fill="#fef3c7" stroke="#d97706"/>
+    <text x="100" y="190" font-size="11" font-weight="bold" text-anchor="middle" fill="#78350f">Gateway WebSockets KDS</text>
+    <text x="100" y="208" font-size="10" text-anchor="middle" fill="#92400e">Canales por sede (1..4)</text>
+  </g>
+
+  <!-- Node 4: Datos HA + S3 (x=975..1205) -->
+  <g transform="translate(975,85)">
+    <polygon points="0,12 12,0 230,0 218,12" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+    <polygon points="218,12 230,0 230,250 218,262" fill="#94a3b8" stroke="#334155" stroke-width="1.5"/>
+    <rect x="0" y="12" width="218" height="250" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+    <text x="109" y="38" font-size="11" text-anchor="middle" fill="#475569">&lt;&lt;VPC Privada · HA 99,9 %&gt;&gt;</text>
+    <text x="109" y="58" font-size="13" font-weight="bold" text-anchor="middle" fill="#0f172a">Nodo Datos Gestionado</text>
+    <rect x="18" y="82" width="182" height="68" rx="4" fill="#fef2f2" stroke="#dc2626"/>
+    <text x="109" y="106" font-size="11" font-weight="bold" text-anchor="middle" fill="#7f1d1d">PostgreSQL Primario + Réplica</text>
+    <text x="109" y="124" font-size="10" text-anchor="middle" fill="#991b1b">13 Tablas 3FN · Failover &lt; 60 s</text>
+    <text x="109" y="138" font-size="10" text-anchor="middle" fill="#991b1b">160 GB NVMe (36 meses)</text>
+    <rect x="18" y="168" width="182" height="60" rx="4" fill="#f1f5f9" stroke="#64748b"/>
+    <text x="109" y="192" font-size="11" font-weight="bold" text-anchor="middle" fill="#334155">Spaces S3 Respaldos Cifrados</text>
+    <text x="109" y="210" font-size="10" text-anchor="middle" fill="#475569">Snapshot diario + WAL 4 h</text>
+  </g>
+
+  <!-- Connections (100px open space each) -->
+  <line x1="245" y1="215" x2="345" y2="215" stroke="#0f172a" stroke-width="2"/>
+  <text x="295" y="192" font-size="11" font-weight="bold" text-anchor="middle" fill="#0369a1">HTTPS/WSS</text>
+  <text x="295" y="206" font-size="11" text-anchor="middle" fill="#0369a1">443 (20 Mbps)</text>
+
+  <line x1="557" y1="215" x2="660" y2="215" stroke="#0f172a" stroke-width="2"/>
+  <text x="608" y="192" font-size="11" font-weight="bold" text-anchor="middle" fill="#14532d">HTTP/WS</text>
+  <text x="608" y="206" font-size="11" text-anchor="middle" fill="#14532d">3000 (VPC)</text>
+
+  <line x1="872" y1="215" x2="975" y2="215" stroke="#dc2626" stroke-width="2"/>
+  <text x="923" y="192" font-size="11" font-weight="bold" text-anchor="middle" fill="#991b1b">TCP/TLS</text>
+  <text x="923" y="206" font-size="11" text-anchor="middle" fill="#991b1b">5432 (VPC)</text>
+
+  <text x="620" y="405" font-size="12" text-anchor="middle" fill="#334155">Trazabilidad de costos B2: Nodo Cliente ($33,8M HW) · Balanceador + 2 Nodos App + BD HA + S3 ($12,24M/año DigitalOcean) · Tolerancia a fallos 99,9 %.</text>
+</svg>
